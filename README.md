@@ -10,7 +10,7 @@ Aplikasi web responsive untuk peminjaman buku perpustakaan, dibangun menggunakan
 
 | Nama | NIM | Peran |
 | --- | --- | --- |
-| Alfarel Abhipraya | 245150707111041 | Project Manager (Ketua) |
+| Alfarel Abhipraya | 245150707111041 | Project Manager |
 | Ahsan Faqih | 245150707111027 | Programmer |
 | Muhammad Farhan Muzakkiy | 245150707111048 | Research |
 | Mukhamad Irfan Nur Khakim | 245150701111021 | SQA |
